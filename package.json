@@ -1,0 +1,37 @@
+{
+  "name": "saig-old-street-design-assistant",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "街巷纹样 · 老街文创图案设计助手：选一条老街，生成三套文创图案，预览明信片、帆布袋与冰箱贴，并导出可打样的印刷稿。",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "node server/index.js",
+    "build:server": "node --check server/index.js && node --check server/app.js && node --check server/designProxy.js",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write \"server/**/*.js\" \"src/**/*.{js,vue,css}\" \"tests/**/*.{js,mjs}\" \"*.{js,json,md}\"",
+    "format:check": "prettier --check \"server/**/*.js\" \"src/**/*.{js,vue,css}\" \"tests/**/*.{js,mjs}\" \"*.{js,json,md}\"",
+    "test": "node --test tests/api.test.js",
+    "test:e2e": "node tests/e2e.mjs",
+    "check": "npm run lint && npm test"
+  },
+  "dependencies": {
+    "@vitejs/plugin-vue": "^6.1.1",
+    "fabric": "^7.4.0",
+    "jszip": "^3.10.1",
+    "pdf-lib": "^1.17.1",
+    "vite": "^7.3.8",
+    "vue": "^3.5.47"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "eslint": "^9.39.5",
+    "eslint-plugin-vue": "^9.33.0",
+    "globals": "^15.15.0",
+    "playwright-core": "^1.49.1",
+    "prettier": "^3.10.3"
+  }
+}

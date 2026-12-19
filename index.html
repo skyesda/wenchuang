@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f2ecdf" />
+    <meta name="description" content="街巷纹样 · 老街文创图案设计助手：选一条老街，生成三套文创图案，预览明信片、帆布袋与冰箱贴，并下载可打样的印刷稿。" />
+    <script>
+      (function () {
+        var theme = 'light'
+        try {
+          var saved = localStorage.getItem('saig-theme')
+          if (saved === 'dark' || saved === 'light') {
+            theme = saved
+          } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            theme = 'dark'
+          }
+        } catch (e) {}
+        document.documentElement.dataset.theme = theme
+      })()
+    </script>
+    <style>
+      html { background: #f2ecdf; }
+      html[data-theme='dark'] { background: #11171a; }
+    </style>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23B4472F'/%3E%3Cpath d='M14 20h36M14 32h36M14 44h36' stroke='%23FBF4E2' stroke-width='4'/%3E%3C/svg%3E"
+    />
+    <title>街巷纹样 · 老街文创图案设计助手｜墨以文化</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

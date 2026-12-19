@@ -1,0 +1,109 @@
+﻿============================================================
+《黎黄陂路》老街文创图案 · 印前预检单
+街巷纹样 · 老街文创图案设计助手（发单方：江岸区墨以文化）
+============================================================
+
+检查时间：2026-12-19 13:12
+主题名称：黎黄陂路
+检查范围：9 份印刷稿（木刻街角 / 花砖纹样 / 招贴剪影 × 明信片 / 帆布袋 / 冰箱贴）
+图案模型：qwen-image-3.0-pro
+版式配色：按三套风格默认配置校验
+预检结论：全部通过（9 / 9），可按 100% 实际尺寸直接打样
+
+一、检查项说明
+1. 稿面渲染像素：按 300dpi 实际渲染出血稿，核对画布宽高与印刷尺寸换算值一致。
+2. PDF 页面出血成品框：解析实际导出的 PDF 页面，核对 MediaBox（含两侧版尾）、BleedBox（出血尺寸）、TrimBox（成品尺寸）的位置与宽高。
+3. PDF AI 标识元数据：核对 PDF 元数据 Subject 与 Keywords 均含 AI-generated 标识。
+4. PNG 像素尺寸：解析实际导出的 PNG 图像头，核对宽高等于印刷尺寸的 300dpi 像素值。
+5. PNG 300dpi 分辨率标记：解析 PNG 的 pHYs 块，核对为 11811 像素/米（300dpi）。
+
+二、逐份检查结果
+[通过] 木刻街角 · 明信片
+    PDF：lihuangpi_woodcut_postcard_300dpi_bleed.pdf
+    PNG：lihuangpi_woodcut_postcard_300dpi_bleed.png
+    ✓ 稿面渲染像素：实测 1819×1252px，与 154×106mm @ 300dpi 一致
+    ✓ PDF 页面出血成品框：MediaBox 166×118mm（两侧各 6mm 版尾）；BleedBox 154×106mm；TrimBox 148×100mm
+    ✓ PDF AI 标识元数据：Subject 与 Keywords 均含 AI-generated 标识
+    ✓ PNG 像素尺寸：实测 1819×1252px
+    ✓ PNG 300dpi 分辨率标记：pHYs 11811×11811 像素/米（300dpi）
+
+[通过] 木刻街角 · 帆布袋
+    PDF：lihuangpi_woodcut_tote_300dpi_bleed.pdf
+    PNG：lihuangpi_woodcut_tote_300dpi_bleed.png
+    ✓ 稿面渲染像素：实测 3661×4134px，与 310×350mm @ 300dpi 一致
+    ✓ PDF 页面出血成品框：MediaBox 322×362mm（两侧各 6mm 版尾）；BleedBox 310×350mm；TrimBox 300×340mm
+    ✓ PDF AI 标识元数据：Subject 与 Keywords 均含 AI-generated 标识
+    ✓ PNG 像素尺寸：实测 3661×4134px
+    ✓ PNG 300dpi 分辨率标记：pHYs 11811×11811 像素/米（300dpi）
+
+[通过] 木刻街角 · 冰箱贴
+    PDF：lihuangpi_woodcut_magnet_300dpi_bleed.pdf
+    PNG：lihuangpi_woodcut_magnet_300dpi_bleed.png
+    ✓ 稿面渲染像素：实测 1016×780px，与 86×66mm @ 300dpi 一致
+    ✓ PDF 页面出血成品框：MediaBox 98×78mm（两侧各 6mm 版尾）；BleedBox 86×66mm；TrimBox 80×60mm
+    ✓ PDF AI 标识元数据：Subject 与 Keywords 均含 AI-generated 标识
+    ✓ PNG 像素尺寸：实测 1016×780px
+    ✓ PNG 300dpi 分辨率标记：pHYs 11811×11811 像素/米（300dpi）
+
+[通过] 花砖纹样 · 明信片
+    PDF：lihuangpi_tile_postcard_300dpi_bleed.pdf
+    PNG：lihuangpi_tile_postcard_300dpi_bleed.png
+    ✓ 稿面渲染像素：实测 1819×1252px，与 154×106mm @ 300dpi 一致
+    ✓ PDF 页面出血成品框：MediaBox 166×118mm（两侧各 6mm 版尾）；BleedBox 154×106mm；TrimBox 148×100mm
+    ✓ PDF AI 标识元数据：Subject 与 Keywords 均含 AI-generated 标识
+    ✓ PNG 像素尺寸：实测 1819×1252px
+    ✓ PNG 300dpi 分辨率标记：pHYs 11811×11811 像素/米（300dpi）
+
+[通过] 花砖纹样 · 帆布袋
+    PDF：lihuangpi_tile_tote_300dpi_bleed.pdf
+    PNG：lihuangpi_tile_tote_300dpi_bleed.png
+    ✓ 稿面渲染像素：实测 3661×4134px，与 310×350mm @ 300dpi 一致
+    ✓ PDF 页面出血成品框：MediaBox 322×362mm（两侧各 6mm 版尾）；BleedBox 310×350mm；TrimBox 300×340mm
+    ✓ PDF AI 标识元数据：Subject 与 Keywords 均含 AI-generated 标识
+    ✓ PNG 像素尺寸：实测 3661×4134px
+    ✓ PNG 300dpi 分辨率标记：pHYs 11811×11811 像素/米（300dpi）
+
+[通过] 花砖纹样 · 冰箱贴
+    PDF：lihuangpi_tile_magnet_300dpi_bleed.pdf
+    PNG：lihuangpi_tile_magnet_300dpi_bleed.png
+    ✓ 稿面渲染像素：实测 1016×780px，与 86×66mm @ 300dpi 一致
+    ✓ PDF 页面出血成品框：MediaBox 98×78mm（两侧各 6mm 版尾）；BleedBox 86×66mm；TrimBox 80×60mm
+    ✓ PDF AI 标识元数据：Subject 与 Keywords 均含 AI-generated 标识
+    ✓ PNG 像素尺寸：实测 1016×780px
+    ✓ PNG 300dpi 分辨率标记：pHYs 11811×11811 像素/米（300dpi）
+
+[通过] 招贴剪影 · 明信片
+    PDF：lihuangpi_poster_postcard_300dpi_bleed.pdf
+    PNG：lihuangpi_poster_postcard_300dpi_bleed.png
+    ✓ 稿面渲染像素：实测 1819×1252px，与 154×106mm @ 300dpi 一致
+    ✓ PDF 页面出血成品框：MediaBox 166×118mm（两侧各 6mm 版尾）；BleedBox 154×106mm；TrimBox 148×100mm
+    ✓ PDF AI 标识元数据：Subject 与 Keywords 均含 AI-generated 标识
+    ✓ PNG 像素尺寸：实测 1819×1252px
+    ✓ PNG 300dpi 分辨率标记：pHYs 11811×11811 像素/米（300dpi）
+
+[通过] 招贴剪影 · 帆布袋
+    PDF：lihuangpi_poster_tote_300dpi_bleed.pdf
+    PNG：lihuangpi_poster_tote_300dpi_bleed.png
+    ✓ 稿面渲染像素：实测 3661×4134px，与 310×350mm @ 300dpi 一致
+    ✓ PDF 页面出血成品框：MediaBox 322×362mm（两侧各 6mm 版尾）；BleedBox 310×350mm；TrimBox 300×340mm
+    ✓ PDF AI 标识元数据：Subject 与 Keywords 均含 AI-generated 标识
+    ✓ PNG 像素尺寸：实测 3661×4134px
+    ✓ PNG 300dpi 分辨率标记：pHYs 11811×11811 像素/米（300dpi）
+
+[通过] 招贴剪影 · 冰箱贴
+    PDF：lihuangpi_poster_magnet_300dpi_bleed.pdf
+    PNG：lihuangpi_poster_magnet_300dpi_bleed.png
+    ✓ 稿面渲染像素：实测 1016×780px，与 86×66mm @ 300dpi 一致
+    ✓ PDF 页面出血成品框：MediaBox 98×78mm（两侧各 6mm 版尾）；BleedBox 86×66mm；TrimBox 80×60mm
+    ✓ PDF AI 标识元数据：Subject 与 Keywords 均含 AI-generated 标识
+    ✓ PNG 像素尺寸：实测 1016×780px
+    ✓ PNG 300dpi 分辨率标记：pHYs 11811×11811 像素/米（300dpi）
+
+三、打样说明
+1. PDF 请按 100% 实际尺寸输出，不要勾选“适合页面”；裁切线仅位于版尾，裁切后不留在成品上。
+2. PNG 已写入 300dpi 分辨率信息，可直接打样或交印厂按出血线裁切。
+3. 文件为 RGB 模式，送 CMYK 印刷前请印厂按纸张与设备打样确认颜色。
+4. 预检结论与当前图案版本及版式配置绑定；任一图案重新生成、恢复旧版，或修改配色 / 画框 / 纸纹 / 文案 / 印章后预检自动失效，需重新运行。
+
+导出时间：2026-12-19 13:12
+============================================================
